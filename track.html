@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123c70">
+    <meta name="description" content="Check a sample application status on the Nagarik Sewa demonstration portal.">
+    <title>Track Application — Nagarik Sewa Demo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body data-current-page="track">
+    <a class="skip-link" href="#main" data-en="Skip to main content" data-ne="मुख्य सामग्रीमा जानुहोस्">Skip to main content</a>
+    <div class="demo-banner"><span class="demo-dot" aria-hidden="true"></span><span data-en="DEMO · Not an official Nepal government site" data-ne="नमुना · नेपाल सरकारको आधिकारिक साइट होइन">DEMO · Not an official Nepal government site</span></div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Nagarik Sewa home"><img class="brand-mark" src="logo.svg" alt=""><span class="brand-copy"><strong data-en="Nagarik Sewa" data-ne="नागरिक सेवा">Nagarik Sewa</strong><small data-en="Public services, made simple" data-ne="सार्वजनिक सेवा सहज रूपमा">Public services, made simple</small></span></a>
+        <nav class="main-nav" aria-label="Main navigation"><a href="services.html" data-page="services" data-en="Services" data-ne="सेवाहरू">Services</a><a href="notices.html" data-page="notices" data-en="Notices" data-ne="सूचना">Notices</a><a href="track.html" data-page="track" data-en="Track application" data-ne="आवेदन हेर्नुहोस्">Track application</a></nav>
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to Nepali">नेपाली</button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero"><div class="page-hero-inner"><p class="eyebrow"><span class="eyebrow-line"></span><span data-en="TRACKING" data-ne="आवेदन अवस्था">TRACKING</span></p><h1 data-en="Track your request." data-ne="आवेदन हेर्नुहोस्।">Track your request.</h1><p data-en="Use the reference number on your receipt." data-ne="रसिदमा भएको सन्दर्भ नम्बर प्रयोग गर्नुहोस्।">Use the reference number on your receipt.</p><a class="breadcrumb-link" href="index.html" data-en="← Home" data-ne="← गृहपृष्ठ">← Home</a></div></section>
+      <section class="section track-page-section">
+        <div class="track-inner track-page-inner">
+          <div class="track-copy"><p class="eyebrow"><span class="eyebrow-line"></span><span data-en="APPLICATION" data-ne="आवेदन">APPLICATION</span></p><h2 data-en="Check your status." data-ne="अवस्था हेर्नुहोस्।">Check your status.</h2><p data-en="Demo results only. Not connected to government systems." data-ne="नमुना नतिजा मात्र। सरकारी प्रणालीसँग जोडिएको छैन।">Demo results only. Not connected to government systems.</p><div class="track-assurance"><span aria-hidden="true">🔒</span><span data-en="No personal data collected." data-ne="व्यक्तिगत विवरण सङ्कलन हुँदैन।">No personal data collected.</span></div></div>
+          <form class="track-form" id="track-form"><label for="reference-number" data-en="Reference number" data-ne="सन्दर्भ नम्बर">Reference number</label><div class="input-with-button"><input id="reference-number" name="reference-number" type="text" placeholder="e.g. NS-DEMO-1048" autocomplete="off" required data-placeholder-en="e.g. NS-DEMO-1048" data-placeholder-ne="जस्तै: NS-DEMO-1048"><button class="button button-primary" type="submit"><span data-en="Check status" data-ne="अवस्था हेर्नुहोस्">Check status</span><span aria-hidden="true">→</span></button></div><p class="form-help" data-en="Any number shows a sample status." data-ne="कुनै पनि नम्बरले नमुना अवस्था देखाउँछ।">Any number shows a sample status.</p><div class="tracking-result" id="tracking-result" role="status" aria-live="polite" hidden></div></form>
+        </div>
+        <p class="data-note"><span aria-hidden="true">ⓘ</span><span data-en="Never use real personal data here." data-ne="यहाँ वास्तविक व्यक्तिगत विवरण नलेख्नुहोस्।">Never use real personal data here.</span></p>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html" aria-label="Nagarik Sewa home"><img class="brand-mark" src="logo.svg" alt=""><span class="brand-copy"><strong data-en="Nagarik Sewa" data-ne="नागरिक सेवा">Nagarik Sewa</strong><small data-en="Citizen service demo" data-ne="नागरिक सेवा नमुना">Citizen service demo</small></span></a><p data-en="Independent demo; not affiliated with Nepal Government. Service details are fictional." data-ne="स्वतन्त्र नमुना; नेपाल सरकारसँग आबद्ध छैन। सेवा विवरण काल्पनिक हुन्।">Independent demo; not affiliated with Nepal Government. Service details are fictional.</p><a href="#main" class="back-top"><span data-en="Back to top" data-ne="माथि जानुहोस्">Back to top</span> ↑</a></div><div class="footer-bottom"><span>© 2025 Nagarik Sewa Demo</span><span data-en="E-governance showcase" data-ne="ई-गभर्नेन्स नमुना">E-governance showcase</span></div></footer>
+  </body>
+</html>
